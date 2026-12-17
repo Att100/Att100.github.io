@@ -12,7 +12,8 @@
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <title>Projects | Yijie  Li</title>
     <meta name="author" content="Yijie  Li">
-    <meta name="description" content="A growing collection of my fantastic projects.">
+    <meta name="description" content="Research projects in 3D vision, motion reconstruction, and generative modeling.">
+    <meta name="keywords" content="Yijie Li, Texas A&amp;M University, 3D computer vision, 4D reconstruction, human-object interaction">
 
 
     <!-- Bootstrap & MDB -->
@@ -81,6 +82,9 @@
               <li class="nav-item ">
                 <a class="nav-link" href="/repositories/">Repositories</a>
               </li>
+              <li class="nav-item ">
+                <a class="nav-link" href="/cv/">CV</a>
+              </li>
 
               <!-- Toogle theme mode -->
               <li class="toggle-container">
@@ -110,51 +114,49 @@
 
           <header class="post-header">
             <h1 class="post-title">Projects</h1>
-            <p class="post-description">A growing collection of my fantastic projects.</p>
+            <p class="post-description">Research projects in 3D vision, motion reconstruction, and generative modeling.</p>
           </header>
 
           <article>
-            <!-- pages/projects.md -->
-<div class="projects">
-  <!-- Display categorized projects -->
-  <h2 class="category">work</h2>
-  <!-- Generate cards for each project -->
-  <div class="grid">
-<!-- _includes/projects.html -->
-<div class="grid-sizer"></div>
-<div class="grid-item">
-  <a href="/projects/1_project/">
-      <div class="card hoverable">
-<figure>
-
-  <picture>
-    
-    <source class="responsive-img-srcset" media="(max-width: 480px)" srcset="/assets/img/project_images/project_1_img_1-480.webp"></source>
-    <source class="responsive-img-srcset" media="(max-width: 800px)" srcset="/assets/img/project_images/project_1_img_1-800.webp"></source>
-    <source class="responsive-img-srcset" media="(max-width: 1400px)" srcset="/assets/img/project_images/project_1_img_1-1400.webp"></source>
-    
-
-    <!-- Fallback to the original file -->
-    <img src="/assets/img/project_images/project_1_img_1.png" width="auto" height="auto" alt="project thumbnail" onerror="this.onerror=null; $('.responsive-img-srcset').remove();">
-
-  </picture>
-
-</figure>
-
-        <div class="card-body">
-          <h2 class="card-title">DDPM</h2>
-          <p class="card-text">PaddlePaddle reproduction of Denoising Diffusion Probabilistic Models (DDPM)</p>
-          <div class="row ml-1 mr-1 p-0">
-          </div>
-        </div>
+            <div class="project-list">
+  
+    <a href="https://att100.github.io/MVInter/">
+      <img src="/assets/img/publication_preview/mvinter.webp" alt="" loading="lazy">
+      <div>
+        <small>WACV 2027 · Accepted</small>
+        <h2>MVInter</h2>
+        <p>Recovering the 3D body meshes of two people from multiple cameras, even when they obscure each other during close interactions.</p>
       </div>
     </a>
-</div>
-  </div>
-  <h2 class="category">else</h2>
-  <!-- Generate cards for each project -->
-  <div class="grid">
-  </div>
+  
+    <a href="https://att100.github.io/MV4DHMR/">
+      <img src="/assets/img/publication_preview/mv4dhmr_wacv2026.png" alt="" loading="lazy">
+      <div>
+        <small>WACV 2026</small>
+        <h2>4D Human Motion Reconstruction in VR</h2>
+        <p>Reconstructing people and their surroundings from synchronized video so viewers can explore the scene in virtual reality.</p>
+      </div>
+    </a>
+  
+    <a href="https://wanghewei16.github.io/Multi-Cali-Anything/" rel="external nofollow noopener" target="_blank">
+      <img src="/assets/img/publication_preview/multicalianything_iros2025.png" alt="" loading="lazy">
+      <div>
+        <small>IROS 2025 · Oral</small>
+        <h2>Multi-Cali Anything</h2>
+        <p>Calibrating large camera arrays with dense image features and structure from motion across multiple frames.</p>
+      </div>
+    </a>
+  
+  
+  
+    <a href="/projects/1_project/">
+      <img src="/assets/img/project_images/project_1_img_1.png" alt="" loading="lazy">
+      <div>
+        <h2>DDPM</h2>
+        <p>PaddlePaddle reproduction of Denoising Diffusion Probabilistic Models (DDPM)</p>
+      </div>
+    </a>
+  
 </div>
 
           </article>
@@ -165,7 +167,7 @@
 
     <!-- Footer -->    <footer class="sticky-bottom mt-5">
       <div class="container">
-        © Copyright 2025 Yijie  Li. Last updated: November 23, 2025.
+        © Copyright 2026 Yijie  Li. Last updated: December 17, 2026.
       </div>
     </footer>
 
