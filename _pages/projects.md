@@ -2,57 +2,46 @@
 layout: page
 title: Projects
 permalink: /projects/
-description: A growing collection of my fantastic projects.
+description: Research projects in 3D vision, motion reconstruction, and generative modeling.
 nav: true
 nav_order: 2
-display_categories: [work, else]
-horizontal: false
+research:
+  - title: MVInter
+    venue: WACV 2027 · Accepted
+    url: https://att100.github.io/MVInter/
+    image: mvinter.webp
+    summary: Recovering the 3D body meshes of two people from multiple cameras, even when they obscure each other during close interactions.
+  - title: 4D Human Motion Reconstruction in VR
+    venue: WACV 2026
+    url: https://att100.github.io/MV4DHMR/
+    image: mv4dhmr_wacv2026.png
+    summary: Reconstructing people and their surroundings from synchronized video so viewers can explore the scene in virtual reality.
+  - title: Multi-Cali Anything
+    venue: IROS 2025 · Oral
+    url: https://wanghewei16.github.io/Multi-Cali-Anything/
+    image: multicalianything_iros2025.png
+    summary: Calibrating large camera arrays with dense image features and structure from motion across multiple frames.
 ---
 
-<!-- pages/projects.md -->
-<div class="projects">
-{%- if site.enable_project_categories and page.display_categories %}
-  <!-- Display categorized projects -->
-  {%- for category in page.display_categories %}
-  <h2 class="category">{{ category }}</h2>
-  {%- assign categorized_projects = site.projects | where: "category", category -%}
-  {%- assign sorted_projects = categorized_projects | sort: "importance" %}
-  <!-- Generate cards for each project -->
-  {% if page.horizontal -%}
-  <div class="container">
-    <div class="row row-cols-2">
-    {%- for project in sorted_projects -%}
-      {% include projects_horizontal.html %}
-    {%- endfor %}
-    </div>
-  </div>
-  {%- else -%}
-  <div class="grid">
-    {%- for project in sorted_projects -%}
-      {% include projects.html %}
-    {%- endfor %}
-  </div>
-  {%- endif -%}
+<div class="project-list">
+  {% for project in page.research %}
+    <a href="{{ project.url }}">
+      <img src="{{ project.image | prepend: '/assets/img/publication_preview/' | relative_url }}" alt="" loading="lazy">
+      <div>
+        <small>{{ project.venue }}</small>
+        <h2>{{ project.title }}</h2>
+        <p>{{ project.summary }}</p>
+      </div>
+    </a>
   {% endfor %}
-
-{%- else -%}
-<!-- Display projects without categories -->
-  {%- assign sorted_projects = site.projects | sort: "importance" -%}
-  <!-- Generate cards for each project -->
-  {% if page.horizontal -%}
-  <div class="container">
-    <div class="row row-cols-2">
-    {%- for project in sorted_projects -%}
-      {% include projects_horizontal.html %}
-    {%- endfor %}
-    </div>
-  </div>
-  {%- else -%}
-  <div class="grid">
-    {%- for project in sorted_projects -%}
-      {% include projects.html %}
-    {%- endfor %}
-  </div>
-  {%- endif -%}
-{%- endif -%}
+  {% assign projects = site.projects | sort: 'importance' %}
+  {% for project in projects %}
+    <a href="{{ project.url | relative_url }}">
+      <img src="{{ project.img | relative_url }}" alt="" loading="lazy">
+      <div>
+        <h2>{{ project.title }}</h2>
+        <p>{{ project.description }}</p>
+      </div>
+    </a>
+  {% endfor %}
 </div>

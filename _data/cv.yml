@@ -1,50 +1,106 @@
-- title: General Information
-  type: map
+- title: Research interests
+  type: list
   contents:
-    - name: Full Name
-      value: Yijie Li
-    - name: Occupation
-      value: Graduate Student
-    - name: Languages
-      value: Chinese, English
+    - 3D computer vision, 4D reconstruction and generation, human-object interaction, and generative models for human and hand motion.
 
 - title: Education
   type: time_table
   contents:
+    - title: PhD in Computer Science
+      institution: Texas A&M University, College Station, TX
+      year: Aug 2026 – Present
+      description:
+        - Department of Computer Science and Engineering, advised by Dr. Cheng Zhang.
+    - title: MS in Artificial Intelligence
+      institution: Northwestern University, McCormick School of Engineering, Evanston, IL
+      year: Sep 2023 – Dec 2024
+      description:
+        - "GPA: 3.94/4.0"
+    - title: Visiting Student
+      institution: Carnegie Mellon University, Robotics Institute, Pittsburgh, PA
+      year: Jun 2024 – Sep 2024
+      description:
+        - Advised by Dr. László A. Jeni.
     - title: BSc in Software Engineering
       institution: University College Dublin, Dublin, Ireland
-      year: 2019 - 2023
-      description: "GPA: 3.74/4.2"
+      year: Sep 2019 – Jul 2023
+      description:
+        - "GPA: 3.74/4.2 · First Class Honours · Top 10%"
     - title: BEng in Software Engineering
       institution: Beijing University of Technology, Beijing, China
-      year: 2019 - 2023
-      description: "GPA: 3.72/4.2"
+      year: 2019 – 2023
+      description:
+        - "GPA: 3.72/4.2"
 
-- title: Experience
+- title: Research and industry experience
   type: time_table
   contents:
-    - title: Undergraduate Researcher
-      institution: University College Dublin, Dublin, Ireland
-      year: 2022-2023
+    - title: PhD Student
+      institution: Texas A&M University, College Station, TX
+      year: Aug 2026 – Present
       description:
-        - Studied light-weight salient object detection
-        - Conducted research in geo-science and remote sensing
+        - I study how to reconstruct hands, objects, and camera motion from first-person video, including when objects are hidden or exchanged between hands.
+        - I explore how geometric foundation models can recover shape and motion over long video sequences.
+    - title: Research Scientist
+      institution: Black Sesame Technologies Inc., San Jose, CA
+      year: Sep 2025 – Jul 2026
+      description:
+        - Developed motion-adaptive sampling for sudden braking and cut-ins, and built map and navigation encoders for end-to-end driving models.
+        - Designed collision and progress rewards for reinforcement learning and built a closed-loop simulator to replay road tests.
+    - title: Research Assistant
+      institution: Carnegie Mellon University, Robotics Institute, Pittsburgh, PA
+      year: Jan 2025 – Aug 2025
+      description:
+        - Developed <a href="https://att100.github.io/MVInter/">MVInter</a> to recover the 3D body meshes of two people interacting at close range. Accepted at WACV 2027.
+        - Built SceneHMR to track people across sparse camera views and reconstruct their surroundings using 3D Gaussian splatting.
+    - title: Visiting Student
+      institution: Carnegie Mellon University, Robotics Institute, Pittsburgh, PA
+      year: Jun 2024 – Sep 2024
+      description:
+        - Built a <a href="https://att100.github.io/MV4DHMR/">multi-view motion reconstruction system</a> and integrated human avatars with 3D scenes in Unity on Meta Quest Pro (WACV 2026).
+        - Reduced mean per-joint position error by 32% and per-vertex error by 24% on CHI3D compared with prior methods.
+    - title: Research Intern
+      institution: Northwestern University, Evanston, IL
+      year: Mar 2024 – Jun 2024
+      description:
+        - Developed CPDR for efficient salient object detection with Prof. Aggelos K. Katsaggelos. Evaluated the models on five benchmarks (BMVC 2024).
     - title: Research Intern
       institution: Tsinghua University, Beijing, China
-      year: 2022-2023
+      year: Jan 2022 – Jan 2023
       description:
-        - Studied generative adversarial models (GAN) and image manipulation .
-    - title: Research Intern
+        - Worked with Prof. Yongjin Liu on image editing with StyleGAN. Built an interface for editing more than 30 facial attributes.
+    - title: Undergraduate Researcher
       institution: University College Dublin, Dublin, Ireland
-      year: 2021-2022
+      year: 2021 – 2023
       description:
-        - Studied stero matching, and real-time driving scene parsing
-        - Conducted research in geoscience and remote sensing
-      
+        - Worked with Dr. Soumyabrata Dev on stereo matching, driving scene parsing, salient object detection, and remote sensing.
+
+- title: Applied projects
+  type: time_table
+  contents:
+    - title: Project Lead · Customer satisfaction
+      institution: Ipsos and Northwestern University, Kellogg School of Management
+      year: Sep 2024 – Dec 2024
+      description:
+        - Led a capstone project to identify drivers of customer satisfaction using causal inference. Deployed a Streamlit simulator on AWS EC2.
+    - title: Project Lead · Medical imaging
+      institution: Northwestern University, Feinberg School of Medicine
+      year: Mar 2024 – Jun 2024
+      description:
+        - Trained a 3D convolutional network to estimate pneumonitis risk from CT images and radiation dose distributions. Used Grad-CAM to visualize which regions influenced predictions.
+
+- title: Technical skills
+  type: list
+  contents:
+    - "<strong>Languages and systems</strong> · Python, C/C++, Java, SQL, JavaScript, HTML, MATLAB, Linux"
+    - "<strong>Machine learning and vision</strong> · PyTorch, TensorFlow, CUDA, OpenCV, PyTorch3D, NumPy, pandas, TensorBoard"
+    - "<strong>Graphics and simulation</strong> · Blender, Unreal Engine, MuJoCo"
+    - "<strong>Foundation models</strong> · VGGT, MoGe-3, FoundationStereo, ViPE, SAM 3D Objects, FoundationPose, SAM 3, FLUX"
+
 - title: Achievements
   type: time_table
   contents:
-    - title: <a href="https://www.coursera.org/learn/neural-networks-deep-learning">Nerual Network and Deep Learning</a>
+    - title: <a href="https://www.coursera.org/learn/neural-networks-deep-learning">Neural Networks and Deep Learning</a>
       year: 2020
       description: 
         - <b>Coursera & DeepLearning.AI</b>
@@ -65,23 +121,12 @@
       items: 
         - BDIC Merit Scholarships for Academic Excellence (<b>Top 20%</b>)
 
-- title: Academic Interests
-  type: nested_list
-  contents:
-    - title: Semantic Segmentation
-      items: 
-        - Geoscience and remote sensing
-        - Medical image processing
-    - title: Light-weight Salient Object Detection
-      items:
-        - Building light-weight and accurate models
-        - Designing effective training strategy
-    - title: GAN and Image Manipulation
-      items:
-        - Designing GAN-based image manipulation algorithm
-        - Solving problem of attribute coupling
-
-- title: Other Interests
+- title: Languages
   type: list
   contents:
-    - <u>Hobbies:</u> Cycling, Movie, Badminton, etc.
+    - Chinese and English
+
+- title: Other interests
+  type: list
+  contents:
+    - Cycling, movies, and badminton

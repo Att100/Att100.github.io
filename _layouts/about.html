@@ -1,75 +1,37 @@
 ---
 layout: default
 ---
+<article class="post about">
+  <header class="about-intro">
+    {% if page.profile.image %}
+      {% assign portrait = page.profile.image | prepend: 'assets/img/' %}
+      {% capture portrait_class %}img-fluid z-depth-1{% if page.profile.image_circular %} rounded-circle{% endif %}{% endcapture %}
+      {% include figure.html path=portrait class=portrait_class alt=page.profile.alt %}
+    {% endif %}
+    <div>
+      <h1 class="post-title"><strong>{{ site.first_name }}</strong> {{ site.last_name }}</h1>
+      <p class="about-role">{{ page.subtitle | escape }}</p>
+      <p>College Station, Texas</p>
+      <nav class="about-links" aria-label="Contact and profiles">
+        <a href="mailto:{{ site.email | encode_email }}"><i class="fas fa-envelope" aria-hidden="true"></i> Email</a>
+        <a href="https://scholar.google.com/citations?user={{ site.scholar_userid }}"><i class="ai ai-google-scholar" aria-hidden="true"></i> Google Scholar</a>
+        <a href="https://github.com/{{ site.github_username }}"><i class="fab fa-github" aria-hidden="true"></i> GitHub</a>
+        <a href="https://www.linkedin.com/in/{{ site.linkedin_username }}/"><i class="fab fa-linkedin" aria-hidden="true"></i> LinkedIn</a>
+        <a href="{{ '/cv/' | relative_url }}"><i class="far fa-file-alt" aria-hidden="true"></i> CV</a>
+      </nav>
+    </div>
+  </header>
 
-<!-- about.html -->
-      <div class="post">
-        <header class="post-header">
-          <!-- <h1 class="post-title">
-           {% if site.title == "blank" -%}<span class="font-weight-bold">{{ site.first_name }}</span> {{ site.middle_name }} {{ site.last_name }}{%- else -%}{{ site.title }}{%- endif %}
-          </h1>
-          <p class="desc">{{ page.subtitle }}</p> -->
-        </header>
+  {{ content }}
 
-        <article>
-          {% if page.profile -%}
-          <!-- <div class="profile float-{%- if page.profile.align == 'left' -%}left{%- else -%}right{%- endif -%}"> -->
-          <div class="profile float-{%- if page.profile.align == 'left' -%}left{%- else -%}right{%- endif -%}" style="width: 27%; margin-right: 3rem;">  
-            {%- if page.profile.image %}
-              {%- assign profile_image_path = page.profile.image | prepend: 'assets/img/' -%}
+  {% if page.news %}
+    <h2><a href="{{ '/news/' | relative_url }}">News</a></h2>
+    {% include news.html %}
+  {% endif %}
 
-              {% if page.profile.image_circular %}
-                {%- assign profile_image_class = "img-fluid z-depth-1 rounded-circle" -%}
-              {% else %}
-                {%- assign profile_image_class = "img-fluid z-depth-1 rounded" -%}
-              {% endif %}
-
-              {% include figure.html 
-              path=profile_image_path 
-              class=profile_image_class
-              alt=page.profile.image -%}
-            {% endif -%}
-            {%- if page.profile.address %}
-            <div class="address">
-              {{ page.profile.address }}
-            </div>
-            {%- endif %}
-          </div>
-          {%- endif %}
-
-          <div class="clearfix">
-            <h1 class="post-title">
-              {% if site.title == "blank" -%}<span class="font-weight-bold">{{ site.first_name }}</span> {{ site.middle_name }} {{ site.last_name }}{%- else -%}{{ site.title }}{%- endif %}
-            </h1>
-            <p class="desc">{{ page.subtitle }}</p>
-            {{ content }}
-          </div>
-
-          <!-- News -->
-          {% if page.news -%}
-            <h2><a href="{{ '/news/' | relative_url }}" style="color: inherit;">news</a></h2>
-            {%- include news.html %}
-          {%- endif %}
-
-          <!-- Selected papers -->
-          {% if page.selected_papers -%}
-            <h2><a href="{{ '/publications/' | relative_url }}" style="color: inherit;">selected publications</a></h2>
-            {%- include selected_papers.html %}
-          {%- endif %}
-
-          <!-- Social -->
-          {%- if page.social %}
-            <div class="social">
-              <div class="contact-icons">
-                {% include social.html %}
-              </div>
-
-              <div class="contact-note">
-                {{ site.contact_note }}
-              </div>
-              
-            </div>
-          {%- endif %}
-        </article>
-
-</div>
+  {% if page.selected_papers %}
+    <h2><a href="{{ '/publications/' | relative_url }}">Selected publications</a></h2>
+    {% include selected_papers.html %}
+    <a href="{{ '/publications/' | relative_url }}">All publications &rarr;</a>
+  {% endif %}
+</article>

@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-Our paper [Multi-Cali Anything: Dense Feature Multi-Frame Structure-from-Motion for Large-Scale Camera Array Calibration](https://arxiv.org/pdf/2503.00737) is accepted by IROS 2025 [Oral Presentation].
+[Multi-Cali Anything](https://wanghewei16.github.io/Multi-Cali-Anything/) was selected for an **oral presentation at IROS 2025**.

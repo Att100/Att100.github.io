@@ -2,18 +2,24 @@
 layout: default
 ---
 <!-- _layouts/cv.html -->
-        <div class="post">
+        <div class="post cv-page">
 
-          <header class="post-header">
-            <h1 class="post-title">{{ page.title }} {% if page.cv_pdf %}<a href="{{ page.cv_pdf | prepend: 'assets/pdf/' | relative_url}}" target="_blank" rel="noopener noreferrer" class="float-right"><i class="fas fa-file-pdf"></i></a>{% endif %}</h1>
-            <p class="post-description">{{ page.description }}</p>
+          <header class="post-header cv-header">
+            <h1 class="post-title">{{ site.first_name }} {{ site.last_name }} <small>Curriculum vitae</small></h1>
+            <button type="button" class="d-print-none" onclick="window.print()">Print / Save PDF</button>
           </header>
+          <p>CS PhD Student at Texas A&amp;M University &middot; College Station, TX</p>
+          <p><a href="mailto:{{ site.email | encode_email }}">{{ site.email | escape }}</a>
+            &middot; <a href="{{ '/publications/' | relative_url }}">Publications</a>
+            &middot; <a href="https://scholar.google.com/citations?user={{ site.scholar_userid }}">Google Scholar</a>
+            &middot; <a href="https://github.com/{{ site.github_username }}">GitHub</a>
+          </p>
 
           <article>
             <div class="cv">
               {% for entry in site.data.cv %}
                 <div class="card mt-3 p-3">
-                  <h3 class="card-title font-weight-medium">{{ entry.title }}</h3>
+                  <h2 class="card-title h4">{{ entry.title }}</h2>
                   <div>
                   {% if entry.type == "list" %}
                     {% include cv/list.html %}

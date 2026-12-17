@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-Our paper [Training-free Multi-View 4D Human Motion Reconstruction Virtual Reality System]() is accepted by WACV 2026.
+Our [VR system for multi-view 4D human motion reconstruction](https://att100.github.io/MV4DHMR/) was accepted at **WACV 2026**.
